@@ -16,7 +16,7 @@ This variety allows buyers to choose vehicles that match their personal and prof
 
 Flexible and Simple Vehicle Finance Solutions
 
-Car financing can often feel complicated, but Stohlman Subaru makes it simple and stress-free. Through its [Vehicle Finance Virginia](https://www.stohlmansubaru.com/financing/index.htm) services, the dealership offers flexible plans designed to suit different budgets and credit profiles.
+Car financing can often feel complicated, but Stohlman Subaru makes it simple and stress-free. Through its [vehicle finance Virginia](https://www.stohlmansubaru.com/financing/index.htm) services, the dealership offers flexible plans designed to suit different budgets and credit profiles.
 
 Customers receive personalized assistance to explore loan and lease options that are transparent and easy to understand. The finance team works with multiple lenders to secure competitive rates, helping make vehicle ownership more affordable and accessible.
 
